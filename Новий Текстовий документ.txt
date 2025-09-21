@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Святковий образ | KASILIA.DRESS</title>
+  <link rel="stylesheet" href="roma.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+ </style>
+<header class="header">
+  <div class="header-inner">
+    <div class="logo">KASILIA.DRESS</div>
+
+    <div class="search-block">
+      <input type="text" placeholder="Пошук">
+      <img src="icon-search.png" alt="Пошук">
+    </div>
+
+    <div class="paw-block">
+      <img src="paw.png" alt="Лапка котика" class="paw">
+    </div>
+
+    <div class="icon-block">
+      <img src="icon-heart.png" alt="Обране" id="open-favorites">
+      <img src="icon-cart.png" alt="Кошик" id="open-cart">
+      <span id="user-name" style="display:none;"></span>
+      <button id="sign-out-btn" style="display:none;">Вийти</button>
+    </div>
+  </div>
+
+  <nav class="nav-menu">
+    <a href="#" class="active"><b>ГОЛОВНА</b></a>
+    <a href="novinki1.html"><b>НОВИНКИ</b></a>
+    <a href="novinki2.html"><b>ХІТИ ПРОДАЖІВ</b></a>
+    <a href="novinki3.html"><b>БЛОГ</b></a>
+    <a href="novinki4.html"><b>МИ</b></a>
+  </nav>
+</header>
+
+<!-- 🟡 Кошик -->
+<div id="cart-overlay" class="details-overlay" style="display:none;">
+  <div class="details-content">
+    <h2>Кошик</h2>
+    <ul id="cart-list" style="list-style:none; padding:0;"></ul>
+    <a href="oplata.html"><button class="cart-button checkout-button">Оформити замовлення</button></a>
+    <button class="cart-button close-button" id="close-cart">Закрити</button>
+  </div>
+</div>
+
+<!-- 🟡 Детальніше -->
+<div id="product-details-overlay" class="details-overlay" style="display:none;">
+  <div class="details-content">
+    <button class="close-button" id="close-details">✕ Закрити</button>
+    <div id="product-details-inner"></div>
+  </div>
+</div>
+  <main class="main-content info-page">
+    <div class="info-container">
+      <h1>5 ідей для святкового образу</h1>
+
+      <p>Поради щодо аксесуарів та текстильних поєднань від наших стилістів допоможуть вам створити незабутній святковий образ.</p>
+
+      <h2>1. Класичний елегантний</h2>
+      <img src="imageselegant.jpg" alt="Класичний елегантний образ" class="outfit-img">
+      <p>Плаття-футляр у нейтральному кольорі, блискучі туфлі та мінімалістичні прикраси.</p>
+
+      <h2>2. Романтичний стиль</h2>
+      <img src="images/romantic.jpg" alt="Романтичний стиль" class="outfit-img">
+      <p>Сукня з мереживом або легким шифоном, пастельні кольори, ніжні сережки та браслети.</p>
+
+      <h2>3. Яскравий акцент</h2>
+      <img src="images/bright.jpg" alt="Яскравий акцент" class="outfit-img">
+      <p>Одяг насиченого кольору, контрастні аксесуари, сміливий макіяж для завершення образу.</p>
+
+      <h2>4. Блиск та святковий настрій</h2>
+      <img src="images/glitter.jpg" alt="Блиск та святковий настрій" class="outfit-img">
+      <p>Сукня з паєтками або металевими вставками, мінімалістичні прикраси, елегантні туфлі.</p>
+
+      <h2>5. Стиль casual для свята</h2>
+      <img src="images/casual.jpg" alt="Стиль casual для свята" class="outfit-img">
+      <p>Костюм або комбінезон у святкових відтінках, яскраві аксесуари, зручне взуття та сумка.</p>
+
+      <h2>Поради стилістів</h2>
+      <ul>
+        <li>Грайте з текстурами: поєднуйте шовк, мереживо та оксамит для багатого вигляду.</li>
+        <li>Аксесуари роблять образ завершеним: підберіть сережки, сумку та взуття в одному стилі.</li>
+        <li>Важлива гармонія кольорів: комбінуйте нейтральні та яскраві відтінки.</li>
+        <li>Не забувайте про комфорт: навіть святковий образ повинен бути зручним.</li>
+      </ul>
+    </div>
+  </main>
+
+</body>
+</html>
